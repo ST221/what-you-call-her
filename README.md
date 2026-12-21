@@ -8,10 +8,10 @@ A cat explains, without regret, why the vase had to go.
 
 > That was the vase your mother gave you, and I've heard what you call her after you hang up.
 
-## Run
+## Try it
 
 ```
-MAKEFUN_OUTPUT_DIR=out python3 main.py && cat out/entry.txt
+MAKEFUN_OUTPUT_DIR=./demo python3 main.py; cat ./demo/entry.txt
 ```
 
-`main.py` checks that the line is one non-empty line within the contest's 280-character limit, then writes it to `entry.txt`. Standard library only.
+The script refuses to write anything blank, multi-line or over 280 characters, writes the excuse to `entry.txt`, and reads it back to be sure. No dependencies.
