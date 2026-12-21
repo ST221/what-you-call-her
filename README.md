@@ -14,4 +14,4 @@ A cat explains, without regret, why the vase had to go.
 MAKEFUN_OUTPUT_DIR=out python3 main.py && cat out/entry.txt
 ```
 
-`main.py` checks that the line is one non-empty line within the contest's character limit, then writes it to `entry.txt`. It uses only the standard library.
+`main.py` checks that the line is one non-empty line within the contest's 280-character limit, then writes it to `entry.txt`. Standard library only.
